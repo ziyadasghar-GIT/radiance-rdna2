@@ -1,0 +1,22 @@
+[
+ {
+  "out": "out/zimg_S_0.jpg",
+  "prompt": "A massive red sandstone gateway of a 14th-century Delhi palace at dusk, its great wooden doors half open onto an empty courtyard, heavy shadows, a single lamp burning in a niche. Mughal miniature painting, fine brushwork, mineral pigments, gold leaf, full bleed, no people.",
+  "seed": 7
+ },
+ {
+  "out": "out/zimg_S_1.jpg",
+  "prompt": "A small white coral-stone mosque among coconut palms on a tropical island at golden hour, turquoise lagoon, white sand, an empty wooden boat on the beach. Mughal miniature painting, fine brushwork, full bleed, no people.",
+  "seed": 7
+ },
+ {
+  "out": "out/zimg_S_2.jpg",
+  "prompt": "A red and white 125cc sports motorcycle parked on a wet cobbled street at night, neon reflections, shallow depth of field, photographic, no people.",
+  "seed": 7
+ },
+ {
+  "out": "out/zimg_S_3.jpg",
+  "prompt": "An old brass astrolabe on a wooden desk beside an open manuscript and an oil lamp, warm light, detailed still life, no people, no text.",
+  "seed": 7
+ }
+]

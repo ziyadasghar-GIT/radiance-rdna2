@@ -131,6 +131,8 @@ grammar in ~100–140 ms.
 
 ## Files
 
+- [`bench/`](bench/): **image, voice and alignment speeds on the same card** (Z-Image Turbo, SDXL,
+  Chatterbox, MMS forced alignment)
 - [`Dockerfile`](Dockerfile): the RDNA2 build
 - [`q35-9b-iq8r-rtn.recipe`](q35-9b-iq8r-rtn.recipe): Qwen3.5-9B → IQ8R
 - [`r2d.yaml`](r2d.yaml): serve config for 12 GB

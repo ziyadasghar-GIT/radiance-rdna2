@@ -1,0 +1,17 @@
+[
+ {
+  "out": "out/tts_0.wav",
+  "text": "The road from Baghdad ran north along the river, and the caravan moved slowly in the heat of the afternoon.",
+  "seed": 1234
+ },
+ {
+  "out": "out/tts_1.wav",
+  "text": "He had written to his teacher three times that winter, and each letter came back with a single line of advice.",
+  "seed": 1234
+ },
+ {
+  "out": "out/tts_2.wav",
+  "text": "Some of the oldest manuscripts survived only because a scribe, centuries later, decided they were worth copying again.",
+  "seed": 1234
+ }
+]
