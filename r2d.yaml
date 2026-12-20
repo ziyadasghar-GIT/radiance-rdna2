@@ -1,0 +1,17 @@
+# Radiance on the RX 6700 XT (12 GB, RDNA2 gfx1031) -- test fleet.
+# Model: Qwen3.5-9B converted locally to IQ8R (q35-9b-iq8r-rtn.recipe).
+server:
+  host: "0.0.0.0"
+  port: 8000
+  capabilities-cache: /data/capabilities.json
+memory:
+  gpu-headroom-mib: 256
+scheduler:
+  load-timeout: 600s
+models:
+  qwen3.5-9b:
+    model: /models/qwen3.5-9b-iq8r.rad
+    tp: 1
+    max-num-seqs: 1
+    max-model-len: 65536
+    kv-cache-dtype: i8
